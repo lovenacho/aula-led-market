@@ -1,10 +1,10 @@
 {
-  "version": "v2.6.5",
-  "url": "https://gitee.com/lovenacho/aula-led-updates/releases/download/v2.6.5/AULA_LED_v2.6.5_Stable.zip",
-  "sha256": "E2786A521D85DC3AF4C5915CE9C3BFB6B76F37C7D368ACD9BB216337CDD03076",
-  "size": 21836344,
+  "version": "v2.6.6",
+  "url": "https://gitee.com/lovenacho/aula-led-updates/releases/download/v2.6.6/%E9%80%90%E5%85%89%E7%81%AF%E5%85%89%E9%A9%B1%E5%8A%A8_v2.6.6_%E7%BB%BF%E8%89%B2%E7%89%88_20261226.zip",
+  "sha256": "C334496513750D3E20202D915499D3C8DA4F4E24AA771502D4F61667C911D876",
+  "size": 21841277,
   "min_app": "v2.5.0",
-  "notes": "v2.6.5 更新",
-  "published": "2026-11-28",
+  "notes": "因服务器迁移，需要正常使用 Pro 版本，请更新到最新版本。",
+  "published": "2026-12-26",
   "mirrors": []
 }
